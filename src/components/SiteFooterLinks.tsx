@@ -35,6 +35,9 @@ export function SiteFooterProducts({ internalPaths }: { internalPaths: string[] 
       <a href="https://deepseekv4pro.com/" target="_blank" rel="noreferrer" className="product-link">
         DeepSeek V4 Pro <ArrowUpRight aria-hidden="true" />
       </a>
+      <a href="https://dssub.com/" target="_blank" rel="noreferrer" className="product-link">
+        DSSUB <ArrowUpRight aria-hidden="true" />
+      </a>
       <a href="https://photocard.ai/" target="_blank" rel="noreferrer" className="product-link">
         Photocard.ai <ArrowUpRight aria-hidden="true" />
       </a>
